@@ -1,0 +1,90 @@
+/* Simplifies padding/margin calculation for all elements */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Page background and vertical centering */
+body {
+    min-height: 100vh;        /* Extend page to full screen height */
+    display: flex;            /* Enable flexbox */
+    justify-content: center;  /* Center horizontally */
+    align-items: center;      /* Center vertically */
+    background-color: #f0f2f5;
+    font-family: Arial, sans-serif;
+}
+
+/* Main card box */
+.container {
+    background-color: white;
+    border-radius: 20px;
+    padding: 40px 30px;
+    width: 90%;               /* Prevent overflow on mobile */
+    max-width: 400px;         /* Prevent too wide on desktop */
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;   /* Stack content vertically */
+    align-items: center;      /* Center content horizontally */
+    gap: 20px;                /* Space between sections */
+}
+
+/* Profile section */
+.profile {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Profile photo */
+.profile-photo {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;       /* Make circular */
+    object-fit: cover;        /* Fit photo into box */
+    border: 3px solid #6c63ff;
+}
+
+/* Name */
+.profile-name {
+    font-size: 22px;
+    font-weight: bold;
+    color: #333;
+}
+
+/* Title */
+.profile-title {
+    font-size: 14px;
+    color: #888;
+}
+
+/* Links section — stacks buttons vertically */
+.links {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 100%;
+}
+
+/* Each link button */
+.link-btn {
+    display: block;
+    text-align: center;
+    padding: 14px;
+    background-color: #6c63ff;
+    color: white;
+    text-decoration: none;    /* Remove underline */
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: bold;
+
+    /* Prepare for hover transition */
+    transition: all 0.3s ease;
+}
+
+/* On hover (Hover effect) */
+.link-btn:hover {
+    background-color: #574fd6;
+    transform: scale(1.04);   /* Slightly enlarge */
+}
