@@ -1,0 +1,176 @@
+/* Reset default margin and padding for all elements */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Center the page vertically and horizontally */
+body {
+    min-height: 100vh;        /* Stretch to full screen height */
+    display: flex;            /* Enable flexbox */
+    justify-content: center;  /* Center horizontally */
+    align-items: center;      /* Center vertically */
+    background-color: #f0f2f5;
+    font-family: Arial, sans-serif;
+}
+
+/* Main card container */
+.container {
+    background-color: white;
+    border-radius: 20px;
+    padding: 40px 30px;
+    width: 90%;               /* Prevent overflow on mobile */
+    max-width: 400px;         /* Limit width on desktop */
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;   /* Stack children vertically */
+    align-items: center;      /* Center children horizontally */
+    gap: 20px;                /* Space between sections */
+}
+
+/* Profile section */
+.profile {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Profile photo */
+.profile-photo {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;       /* Make it circular */
+    object-fit: cover;        /* Fit image inside the circle */
+    border: 3px solid #6c63ff;
+}
+
+/* Name */
+.profile-name {
+    font-size: 22px;
+    font-weight: bold;
+    color: #333;
+}
+
+/* Title / Role */
+.profile-title {
+    font-size: 14px;
+    color: #888;
+}
+
+/* Links section — stacks buttons vertically */
+.links {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 100%;
+}
+
+/* Each link button */
+.link-btn {
+    display: block;
+    text-align: center;
+    padding: 14px;
+    background-color: #6c63ff;
+    color: white;
+    text-decoration: none;    /* Remove underline */
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: bold;
+
+    /* Prepare for smooth hover transition */
+    transition: all 0.3s ease;
+}
+
+/* Hover effect on link buttons */
+.link-btn:hover {
+    background-color: #574fd6;
+    transform: scale(1.04);   /* Slightly grow on hover */
+}
+
+/* ===== DARK MODE ===== */
+
+/* When body has "dark" class, page background darkens */
+body.dark {
+    background-color: #1a1a2e;
+}
+
+/* Card also darkens */
+body.dark .container {
+    background-color: #16213e;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+}
+
+/* Text turns white */
+body.dark .profile-name {
+    color: #ffffff;
+}
+
+body.dark .profile-title {
+    color: #aaaaaa;
+}
+
+/* ===== COUNTDOWN TIMER ===== */
+
+.countdown-section {
+    text-align: center;
+    width: 100%;
+}
+
+.countdown-title {
+    font-size: 13px;
+    color: #888;
+    margin-bottom: 10px;
+}
+
+.countdown-timer {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.time-box {
+    background-color: #6c63ff;
+    color: white;
+    border-radius: 10px;
+    padding: 10px 14px;
+    min-width: 60px;
+    text-align: center;
+}
+
+.time-box span {
+    font-size: 24px;
+    font-weight: bold;
+    display: block;
+}
+
+.time-box p {
+    font-size: 11px;
+    margin-top: 4px;
+}
+
+/* Countdown title color in dark mode */
+body.dark .countdown-title {
+    color: #aaaaaa;
+}
+
+/* ===== DARK MODE BUTTON ===== */
+
+.dark-mode-btn {
+    margin-top: 10px;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 12px;
+    background-color: #333;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Hover effect on dark mode button */
+.dark-mode-btn:hover {
+    background-color: #555;
+    transform: scale(1.04);
+}
